@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 390" width="1440" height="390">
+ <title>RalphX</title><defs><linearGradient id="sky" x2="1" y2=".45"><stop stop-color="#24301c"/><stop offset=".55" stop-color="#303b25"/><stop offset="1" stop-color="#909778"/></linearGradient><pattern id="w" width="9" height="7" patternUnits="userSpaceOnUse"><path fill="#fff6e5" opacity=".13" d="M1 1h5v3H1z"/></pattern></defs>
+ <path fill="url(#sky)" d="M0 0h1440v390H0z"/>
+<path fill="#606b50" d="M720 390V365l70 -9V390Z"/><path fill="url(#w)" d="M724 368h58V390H724Z"/>
+<path fill="#606b50" d="M800 390V331l37 -9V390Z"/><path fill="url(#w)" d="M804 334h25V390H804Z"/>
+<path fill="#606b50" d="M845 390V347l51 -9V390Z"/><path fill="url(#w)" d="M849 350h39V390H849Z"/>
+<path fill="#606b50" d="M905 390V318l79 -9V390Z"/><path fill="url(#w)" d="M909 321h67V390H909Z"/>
+<path fill="#606b50" d="M993 390V248l66 -9V390Z"/><path fill="url(#w)" d="M997 251h54V390H997Z"/>
+<path fill="#606b50" d="M1064 390V236l70 -9V390Z"/><path fill="url(#w)" d="M1068 239h58V390H1068Z"/>
+<path fill="#606b50" d="M1145 390V280l56 -9V390Z"/><path fill="url(#w)" d="M1149 283h44V390H1149Z"/>
+<path fill="#606b50" d="M1208 390V263l85 -9V390Z"/><path fill="url(#w)" d="M1212 266h73V390H1212Z"/>
+<path fill="#606b50" d="M1298 390V270l80 -9V390Z"/><path fill="url(#w)" d="M1302 273h68V390H1302Z"/>
+<path fill="#606b50" d="M1383 390V251l71 -9V390Z"/><path fill="url(#w)" d="M1387 254h59V390H1387Z"/>
+<path fill="#404d34" d="M748 390V400l79 -9V390Z"/><path fill="url(#w)" d="M752 403h67V390H752Z"/>
+<path fill="#404d34" d="M830 390V396l31 -9V390Z"/><path fill="url(#w)" d="M834 399h19V390H834Z"/>
+<path fill="#404d34" d="M873 390V358l33 -9V390Z"/><path fill="url(#w)" d="M877 361h21V390H877Z"/>
+<path fill="#404d34" d="M914 390V308l35 -9V390Z"/><path fill="url(#w)" d="M918 311h23V390H918Z"/>
+<path fill="#404d34" d="M961 390V335l36 -9V390Z"/><path fill="url(#w)" d="M965 338h24V390H965Z"/>
+<path fill="#404d34" d="M1007 390V334l67 -9V390Z"/><path fill="url(#w)" d="M1011 337h55V390H1011Z"/>
+<path fill="#404d34" d="M1084 390V336l72 -9V390Z"/><path fill="url(#w)" d="M1088 339h60V390H1088Z"/>
+<path fill="#404d34" d="M1158 390V249l60 -9V390Z"/><path fill="url(#w)" d="M1162 252h48V390H1162Z"/>
+<path fill="#404d34" d="M1221 390V258l54 -9V390Z"/><path fill="url(#w)" d="M1225 261h42V390H1225Z"/>
+<path fill="#404d34" d="M1287 390V191l58 -9V390Z"/><path fill="url(#w)" d="M1291 194h46V390H1291Z"/>
+<path fill="#404d34" d="M1356 390V220l29 -9V390Z"/><path fill="url(#w)" d="M1360 223h17V390H1360Z"/>
+<path fill="#404d34" d="M1397 390V111l40 -9V390Z"/><path fill="url(#w)" d="M1401 114h28V390H1401Z"/>
+<path fill="#1d2919" d="M776 390V445l51 -9V390Z"/><path fill="url(#w)" d="M780 448h39V390H780Z"/>
+<path fill="#1d2919" d="M840 390V423l47 -9V390Z"/><path fill="url(#w)" d="M844 426h35V390H844Z"/>
+<path fill="#1d2919" d="M890 390V417l49 -9V390Z"/><path fill="url(#w)" d="M894 420h37V390H894Z"/>
+<path fill="#1d2919" d="M946 390V392l64 -9V390Z"/><path fill="url(#w)" d="M950 395h52V390H950Z"/>
+<path fill="#1d2919" d="M1020 390V394l52 -9V390Z"/><path fill="url(#w)" d="M1024 397h40V390H1024Z"/>
+<path fill="#1d2919" d="M1080 390V404l29 -9V390Z"/><path fill="url(#w)" d="M1084 407h17V390H1084Z"/>
+<path fill="#1d2919" d="M1114 390V292l30 -9V390Z"/><path fill="url(#w)" d="M1118 295h18V390H1118Z"/>
+<path fill="#1d2919" d="M1152 390V361l66 -9V390Z"/><path fill="url(#w)" d="M1156 364h54V390H1156Z"/>
+<path fill="#1d2919" d="M1221 390V230l42 -9V390Z"/><path fill="url(#w)" d="M1225 233h30V390H1225Z"/>
+<path fill="#1d2919" d="M1267 390V365l45 -9V390Z"/><path fill="url(#w)" d="M1271 368h33V390H1271Z"/>
+<path fill="#1d2919" d="M1314 390V268l59 -9V390Z"/><path fill="url(#w)" d="M1318 271h47V390H1318Z"/>
+<path fill="#1d2919" d="M1380 390V200l74 -9V390Z"/><path fill="url(#w)" d="M1384 203h62V390H1384Z"/>
+<g fill="#fff6e5"><path transform="translate(108 124) scale(.2)" d="M0 0H430V196H216V404H0Z M432 197H652V301Q652 481 443 550L607 698H352L218 549V406H265Q432 406 432 298Z"/><text x="282" y="236" font-family="Arial, sans-serif" font-size="120" font-weight="bold" letter-spacing="-6">RalphX</text></g></svg>
