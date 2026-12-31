@@ -6,6 +6,12 @@
 
 [Explore RalphX](https://ralphxagents.com/) · [Open Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Follow on X](https://x.com/RalphXagents)
 
+**$RALPHX · X Layer · Chain ID 196**
+
+```text
+0x9d611d1ef54482c51c541995ae5a3cf4987dee22
+```
+
 RalphX helps you follow network activity, monitor a public wallet and inspect the permissions you gave a block reader. You can try these tools without connecting a wallet or sharing a private key.
 
 ## Try a one-minute session
