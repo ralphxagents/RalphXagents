@@ -2,6 +2,8 @@
 
 # RalphX
 
+**Ticker** · `$RALPH`
+
 **Read-only agents for X Layer, with locally verifiable permission records.**
 
 [Explore RalphX](https://ralphxagents.com/) · [Open Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Follow on X](https://x.com/RalphXagents)
