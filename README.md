@@ -2,10 +2,6 @@
 
 # RalphX
 
-**Ticker** · `$RALPH`
-
-**X Layer contract** · `0x68e66274412b88eaab2aa394f2b7f9562b2aaf1c`
-
 **Read-only agents for X Layer, with locally verifiable permission records.**
 
 [Explore RalphX](https://ralphxagents.com/) · [Open Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Follow on X](https://x.com/RalphXagents)
