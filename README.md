@@ -2,9 +2,9 @@
 
 # RalphX
 
-**Ticker** · `$RALPHA`
+**Ticker** · `$RALPHX`
 
-**Read-only agents for X Layer, with locally verifiable permission records.**
+**Read-only agents for Base, with locally verifiable permission records.**
 
 [Explore RalphX](https://ralphxagents.com/) · [Open Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Follow on X](https://x.com/RalphXagents)
 
@@ -13,7 +13,7 @@ RalphX helps you follow network activity, monitor a public wallet and inspect th
 ## Try a one-minute session
 
 1. Open [Block Reader](https://ralphxagents.com/#work) and register an agent in your browser.
-2. Choose one minute and grant access. The reader checks X Layer for a new block every three seconds.
+2. Choose one minute and grant access. The reader checks chain 196 for a new block every three seconds.
 3. Revoke access before the minute ends. Export the signed JSON before refreshing the tab.
 4. Open [Record Verifier](https://ralphxagents.com/#verify) and select the file. Compare the last recorded event with the action you took.
 
