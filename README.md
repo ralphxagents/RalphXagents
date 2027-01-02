@@ -2,7 +2,7 @@
 
 # RalphX
 
-**Ticker** · `$RALPHX`
+**Ticker** · `$RALPHA`
 
 **Read-only agents for X Layer, with locally verifiable permission records.**
 
